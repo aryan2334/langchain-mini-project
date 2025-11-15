@@ -1,0 +1,1 @@
+Chloroplasts capture photons via pigment-protein complexes. The light reactions generate ATP and NADPH, feeding the Calvin cycle discovered by Melvin Calvin and colleagues in 1950. Stomatal regulation balances CO2 uptake with water loss, so plants modulate opening based on humidity and light.

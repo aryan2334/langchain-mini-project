@@ -1,0 +1,1 @@
+Grid planners increasingly pair wind and solar farms with storage. Pumped hydro remains the largest deployed technology, while lithium-ion batteries handle fast frequency response. Researchers track levelized cost of storage to compare chemistries, emphasizing cycle life and round-trip efficiency.

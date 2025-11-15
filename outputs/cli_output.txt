@@ -1,0 +1,16 @@
+
+=== Answer ===
+Mock answer (deterministic fallback — no OpenAI key detected).
+Question: What is Apollo Guidance Software?
+Key points grounded in retrieved context:
+  1. Apollo Guidance Computer engineers leaned heavily on rope memory woven by hand. Margaret Hamilton's team popularized the term "software engineering" after developing rigorous error handling. The famous 1201 and 1202… [apollo_guidance_brief.txt]
+  2. # Ada Lovelace Notes Ada Lovelace described an algorithm for Bernoulli numbers in 1843. Her commentary on Babbage's Analytical Engine emphasized symbolic manipulation: engines could "compose elaborate pieces of music"… [ada_lovelace_notes.md]
+  3. Asimov's Three Laws of Robotics introduced speculative ethics in 1942 fiction, yet real-world AI guidelines now stress transparency, accountability, and human oversight. The 2019 OECD principles emphasize robustness and… [machine_ethics_digest.md]
+  4. Cyber-physical systems blend computation with sensing and actuation. Engineers model feedback loops using control theory to guarantee stability, while formal verification checks safety constraints. Classic examples… [cyber_physics_intro.md]
+Confidence: derived directly from retrieved snippets above.
+
+=== Sources ===
+- [1] apollo_guidance_brief.txt: Apollo Guidance Computer engineers leaned heavily on rope memory woven by hand. Margaret Hamilton's team popularized the term "software engineering" after…
+- [2] ada_lovelace_notes.md: # Ada Lovelace Notes Ada Lovelace described an algorithm for Bernoulli numbers in 1843. Her commentary on Babbage's Analytical Engine emphasized symbolic…
+- [3] machine_ethics_digest.md: Asimov's Three Laws of Robotics introduced speculative ethics in 1942 fiction, yet real-world AI guidelines now stress transparency, accountability, and human…
+- [4] cyber_physics_intro.md: Cyber-physical systems blend computation with sensing and actuation. Engineers model feedback loops using control theory to guarantee stability, while formal…

@@ -1,0 +1,1 @@
+Cyber-physical systems blend computation with sensing and actuation. Engineers model feedback loops using control theory to guarantee stability, while formal verification checks safety constraints. Classic examples include autonomous vehicles, smart grids, and medical infusion pumps.

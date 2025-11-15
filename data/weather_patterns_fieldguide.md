@@ -1,0 +1,1 @@
+Long-term weather patterns arise from interactions between solar heating, rotation, and topography. The Hadley, Ferrel, and Polar cells transport heat poleward, while jet streams mark boundaries between the cells. Mariners historically tracked trade winds along predictable latitudinal belts to cross oceans.

@@ -1,0 +1,1 @@
+Carl Friedrich Gauss developed the method of least squares while analyzing asteroid Ceres observations. The normal distribution, later called the Gaussian, emerged from error analysis on repeated measurements. Its bell curve describes countless natural phenomena when independent random effects accumulate.

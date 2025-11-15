@@ -1,0 +1,1 @@
+Apollo Guidance Computer engineers leaned heavily on rope memory woven by hand. Margaret Hamilton's team popularized the term "software engineering" after developing rigorous error handling. The famous 1201 and 1202 alarms during Apollo 11 simply indicated executive overflow; priority scheduling saved the landing.

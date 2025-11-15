@@ -1,0 +1,1 @@
+Asimov's Three Laws of Robotics introduced speculative ethics in 1942 fiction, yet real-world AI guidelines now stress transparency, accountability, and human oversight. The 2019 OECD principles emphasize robustness and fairness, echoing long-standing debates about delegating decisions to automation.

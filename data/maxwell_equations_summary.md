@@ -1,0 +1,1 @@
+James Clerk Maxwell unified electricity, magnetism, and optics in four differential equations published between 1861 and 1865. Wave solutions traveling at the speed of light suggested that light itself was electromagnetic radiation. Later experiments by Hertz validated the prediction, birthing radio technologies.

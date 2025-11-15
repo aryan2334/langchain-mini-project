@@ -1,0 +1,1 @@
+Benjamin Franklin helped map the Gulf Stream while serving as deputy postmaster. Modern oceanography describes thermohaline circulation as a global conveyor belt driven by density differences. Surface currents also shape climate; the North Atlantic Drift keeps Western Europe milder than similar latitudes in Canada.

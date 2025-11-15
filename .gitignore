@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
+.env
+.env.*
+venv/
+.mypy_cache/
+.pytest_cache/
+.cache/
+artifacts/
+index/
+faiss_store/
+.vectorstore/
+.streamlit/
